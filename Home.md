@@ -1,1 +1,1 @@
-Welcome to the SoMTD wiki!
+Strafe of Mythology TD
