@@ -3,4 +3,4 @@
 ##### Game Designer - [Marcelo Martins](www.github.com/oliveiraMarcelo)
 ##### Gerente - [Jônnatas Lenonn](www.github.com/jonnatas)
 
-#### Nome do Jogo: Strife of Mythology
+#### Nome do Jogo: Strife of Mythology TD
