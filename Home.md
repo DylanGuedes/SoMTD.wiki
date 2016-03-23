@@ -1,1 +1,1 @@
-Welcome to the AgeTD wiki!
+Welcome to the SoMTD wiki!
