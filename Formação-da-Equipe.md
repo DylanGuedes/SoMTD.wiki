@@ -1,6 +1,6 @@
-#### Programador 1 - Dylan Guedes
-#### Programador 2 - Victor Henrique
-#### Game Designer - Marcelo Martins
-#### Gerente - Jônnatas
+##### Programador 1 - [Dylan Guedes](www.github.com/DylanGuedes)
+##### Programador 2 - [Victor Henrique](www.github.com/victorhmf)
+##### Game Designer - [Marcelo Martins](www.github.com/oliveiraMarcelo)
+##### Gerente - [Jônnatas Lenonn](www.github.com/jonnatas)
 
 #### Nome do Jogo: Strife of Mythology
