@@ -7,7 +7,7 @@
 <p>Como a equipe nunca trabalhou em desenvolvimento de jogos, não temos casos de sucesso a relatar, porém a equipe já trabalhou em outros tipos de desenvolvimento de software.</p>
 localização:	 Universidade de brasília- campus Gama- FGA
 <h2>Nome fantasia</h2> StrifeOfMythologyTD.
-<h2>Conhecimento</h2>
+<h2>Descrição da Equipe</h2>
 <h3>Integrante: Jônnatas Lennon Lima Costa</h3>
 Função principal no projeto: **Gerente**.
 <p>Possuo conhecimento em algumas linguagens de programação orientadas a objetos, principalmente java. Além de conhecimento básico em Python,  Ruby e  C++.</p>
