@@ -15,6 +15,12 @@ Função principal no projeto: **Gerente**.
 <p>Não possuo nenhum conhecimento em desenvolvimentos de jogos, porém estou bem empolgado em aprender.</p>
 <p>Com relação a Engenharia de Software, possuo um bom conhecimento em engenharia de Requisitos, e gerências de projeto Ágeis com o Scrum, e conhecimento básico no modelo tradicional com o RUP.</p>					
 **Contato: jonatas_lenon at hotmail dot com**
+<h3>Integrante: Marcelo Martins de Oliveira</h3>
+Função principal no projeto: **Game Designer**. 
+<p>Possuo conhecimento em algumas linguagens de programação orientadas a objetos, como Ruby,Java e C++, voltado para linguagens estruturadas,possuo conhecimento apenas em C.</p>
+<p>Nunca participei de desenvolvimento de jogos,e não possuo conhecimento da biblioteca SDL.</p>
+<p>Em relação a Engenharia de software, possuo conhecimento da área de requisitos, e também possuo conhecimento em algumas metodologias de desenvolvimento de software tradicionais e ágeis,como RUP e XP.</p>
+**Contato: martins.oliveira.mo at gmail dot com**
 <h3>Integrante: Victor Henrique Magalhães Fernandes</h3>
 Função principal no projeto: **Programador**. 
 <p>Tendo em vista as linguagens de programação, no paradigma de orientação a objetos, possuo conhecimento em linguagens como java, c++, c# e ruby. Já no paradigma estruturado possuo conhecimento apenas na linguagem C.</p>
