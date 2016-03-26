@@ -2,7 +2,8 @@
 
 <h2>Histórico da equipe</h2>
 <p>Embora os membros da equipe sejam amigos já há alguns semestres, nunca trabalharam juntos num projeto de _software_ ou no desenvolvimento de um jogo.
-Casos de sucesso</p>
+</p>
+<h2>Casos de sucesso</h2>
 <p>Como a equipe nunca trabalhou em desenvolvimento de jogos, não temos casos de sucesso a relatar, porém a equipe já trabalhou em outros tipos de desenvolvimento de software.</p>
 localização:	 Universidade de brasília- campus Gama- FGA
 <h2>Nome fantasia</h2> StrifeOfMythologyTD.
