@@ -1,13 +1,20 @@
 <h1> Documento de Apresentação da Equipe
 
 ## Sumário
-[1. Histórico da Equipe](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Documento-de-Apresenta%C3%A7%C3%A3o-da-Equipe#hist%C3%B3rico-da-equipe)
-[2. Casos de Sucesso](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Documento-de-Apresenta%C3%A7%C3%A3o-da-Equipe#casos-de-sucesso)
-[3. Nome Fantasia](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Documento-de-Apresenta%C3%A7%C3%A3o-da-Equipe#nome-fantasia)
-[4. Descrição da Equipe](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Documento-de-Apresenta%C3%A7%C3%A3o-da-Equipe#descri%C3%A7%C3%A3o-da-equipe)
+*[1. Histórico da Equipe](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Documento-de-Apresenta%C3%A7%C3%A3o-da-Equipe#hist%C3%B3rico-da-equipe)*
+
+*[2. Casos de Sucesso](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Documento-de-Apresenta%C3%A7%C3%A3o-da-Equipe#casos-de-sucesso)*
+
+*[3. Nome Fantasia](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Documento-de-Apresenta%C3%A7%C3%A3o-da-Equipe#nome-fantasia)*
+
+*[4. Descrição da Equipe](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Documento-de-Apresenta%C3%A7%C3%A3o-da-Equipe#descri%C3%A7%C3%A3o-da-equipe)*
+
 [4.1. Jônnatas](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Documento-de-Apresenta%C3%A7%C3%A3o-da-Equipe#integrante-j%C3%B4nnatas-lennon-lima-costa)
+
 [4.2. Marcelo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Documento-de-Apresenta%C3%A7%C3%A3o-da-Equipe#integrante-marcelo-martins-de-oliveira)
+
 [4.3. Victor](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Documento-de-Apresenta%C3%A7%C3%A3o-da-Equipe#integrante-victor-henrique-magalh%C3%A3es-fernandes)
+
 [4.4. Dylan](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Documento-de-Apresenta%C3%A7%C3%A3o-da-Equipe#integrante-dylan-jefferson-m-guimar%C3%A3es-guedes)
 
 <h2>Histórico da equipe</h2>
