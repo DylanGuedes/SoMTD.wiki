@@ -1,1 +1,6 @@
-O SoMTD é um jogo de "Tower Defense", onde o objetivo é impedir que as "waves" de monstros avancem pela trilha, para isso utiliza-se torres, cada uma com um certo tipo de atributo e dano variado. A medida em que se vence "waves", elas ficarão mais fortes. Haverá uma espécie de dinheiro que servirá para evoluir torres, que será obtido  conforme os monstros forem derrotados dentro da "wave". Conforme o nível da "wave" é aumentado, o mapa vai mudando para um período diferente e as torres são atualizadas, por exemplo, se o mapa está na idade da pedra no período Eolítico, ele passará para a idade da pedra Paleolítico, ou período da Pedra Lascada.
+O SoMTD é um jogo de estilo *Tower Defense*, onde o objetivo é impedir que as *waves* de monstros avancem pela *trilha* utilizando torres que atacam. A medida em que as "waves" são vencidas, elas ficam mais fortes e difíceis. Haverá um recurso que servirá para evoluir e construir torres, e que será obtido  conforme os monstros forem derrotados. 
+
+## Glossário
+**Wave**: Um conjunto de inimigos que nascem em conjunto em momentos do jogo.
+**Trilha**: Caminho pré-determinado que será seguido pelas waves. Caso um inimigo chegue ao fim da trilha, o jogador sofre uma punição.
+**Tower Defense**: Um estilo de jogo onde um jogador deve impedir unidades inimigas de completarem seu objetivo utilizando torres.
