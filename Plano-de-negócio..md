@@ -75,7 +75,6 @@ Para tentar conseguir algum lucros as equipes de desenvolvimento de jogos indepe
 
 Neste contexto espera-se um lucro de 10% em relação ao custo total do projeto.
 
-##  Projeção do número de cópias a serem vendidas para recuperar o investimento e para se obter o lucro 
-esperado
+##  Projeção do número de cópias a serem vendidas para recuperar o investimento.
 
-Faturamento desejável para obtenção de lucro R$ 172.276,00 x 10% = R$ 189.503,60 , considerando que o jogo deve ter um preço acessível para conseguir alcançar o máximo possível de público estimulou-se o preço em dois reais. Deste modo para alcançar o valor estipulado será necessário a venda de pelo menos 94.752 cópias do jogo 
+Como faturamento desejável para obtenção de lucro, de R$ 189.503,60  este vindo do calculo de 'R$ 172.276,00 x 10% = ', deste modo, considerando que o jogo deve ter um preço acessível para conseguir alcançar o máximo possível de público estimulou-se o preço em dois reais. Assim para alcançar o valor investido, será necessário a venda de pelo menos <strong>94.752</strong> cópias do jogo 
