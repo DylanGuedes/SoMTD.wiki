@@ -75,9 +75,7 @@ Para tentar conseguir algum lucros as equipes de desenvolvimento de jogos indepe
 
 Neste contexto espera-se um lucro de 10% em relação ao custo total do projeto.
 
-##  Número estimado de cópias a serem vendidas
-
-##  Preço estimado de venda
-
 ##  Projeção do número de cópias a serem vendidas para recuperar o investimento e para se obter o lucro 
 esperado
+
+Faturamento desejável para obtenção de lucro R$ 172.276,00 x 10% = R$ 189.503,60 , considerando que o jogo deve ter um preço acessível para conseguir alcançar o máximo possível de público estimulou-se o preço em dois reais. Deste modo para alcançar o valor estipulado será necessário a venda de pelo menos 94.752 cópias do jogo 
