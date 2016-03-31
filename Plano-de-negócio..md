@@ -63,7 +63,7 @@ Custo em Recursos Humanos
 3. Aluno de musica = 2 x 1200hrs x R$ 19,01 /h = <strong>R$ 45.840,00</strong>
 4. Total =  <strong>R$ 153.096,00</strong>
 
-### Custo total
+### Custo total do jogo
 Custo em Recursos Humanos + Recursos Tecnológicos 
 R$ 153.096,00 + R$ 19,180 = <strong>R$ 172.276,00</strong>
 
@@ -76,8 +76,6 @@ Para tentar conseguir algum lucros as equipes de desenvolvimento de jogos indepe
 Neste contexto espera-se um lucro de 10% em relação ao custo total do projeto.
 
 ##  Número estimado de cópias a serem vendidas
-
-##  Custos em software, hardware, material de consumo e recursos humanos
 
 ##  Preço estimado de venda
 
