@@ -8,3 +8,4 @@
 - [Cronograma](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0ByT_syrpP9tqTmxEUDQySzRjejg)
 
 ### Planejamento
+- [GDD](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Desing-Document)
