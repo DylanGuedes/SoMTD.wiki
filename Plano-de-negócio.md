@@ -23,49 +23,50 @@ A qualidade sempre será um fator determinante no sucesso de qualquer projeto, a
 Com relação aos recursos, não haverá grandes mudanças ao longo do projeto, sendo assim este tópico fica em segundo plano.
   
 ##  Plataformas
-O ambiente no qual o jogo será inicialmente disponibilizado será nos PC's, os quais podem ser nos Sistemas Operacionais Windows e Linux.
+O ambiente no qual o jogo será inicialmente disponibilizado, será nos PC's, os quais podem ser nos Sistemas Operacionais Windows ou Linux.
 
 ##  Público-alvo
 O público alvo, são pessoas de qualquer faixa etária, que gostam de experimentar jogos novos, mais especificamente no sub-gênero <em><strong>Tower Defense</em></strong>.
 
 ##  Estratégia de divulgação
-Uma possível estratégia de divulgação será a publicação do jogo na <em>[Steam](http://steamcommunity.com/greenlight/faq/?l=brazilian)</em>, devido ao grande reconhecimento por parte dos fan de jogos, alcançando graças a popularidade da _Steam_ o máximo de jogadores possíveis, com os recursos disponíveis pela equipe. A_Steam_ cobra uma taxa única de $100,00, cobrada no primeiro cadastro na plataforma, feito o cadastro é possível a publicação de quantos jogos o desenvolvedor quiser, associado a esta conta.  
+Uma possível estratégia de divulgação será a publicação do jogo na <em>[Steam](http://steamcommunity.com/greenlight/faq/?l=brazilian)</em>, devido ao grande reconhecimento por parte dos fan de jogos, alcançando graças a popularidade da _Steam_ o máximo de jogadores possíveis, com os recursos disponíveis pela equipe. A_Steam_ cobra uma taxa única de $100,00, cobrada no primeiro cadastro na plataforma, após o cadastro é possível, associado a esta conta, a publicação de quantos jogos o desenvolvedor quiser.  
 
 ##  Recursos disponíveis
-Neste calculo tentou-se ao máximo a diminuição de gastos, através da utilização de softwares e demais itens <em>Opem Souce</em>, então considerou-se a seguinte tabela:
+Neste cálculo tentou-se ao máximo a diminuição de gastos, através da utilização de softwares e demais itens <em>Opem Souce</em>, então considerou-se a seguinte tabela:
 
 ### Recursos Tecnológicos 
 
 Recursos|Quantidade|Valor Unitário|Total
 -----|------|---------|-----
-Notebooks|7|R$ 2.500,00|R$ 17.500,00
-Publicação na Steam|1|R$ 390,00|R$ 390,00
-Linux|7|0|0
-Windows 10|3|R$ 400|R$1200,00
-Adobe Ilustrator CC |1|R$ 90,00| R$90,00
+Notebooks|8|R$ 2.500,00|R$ 20.000,00
+Publicação na Steam|1|R$ 359,17|R$ 359,17
+Linux|4|0|0
+Windows 10|4|R$ 400|R$ 1.600,00
+Adobe Ilustrator CC |2|R$ 44,00/mês (4 meses)| R$ 352,00
 Audacity |2|0|0
 
-Total|
+Total Recursos Tecnológicos |
 ------|
-R$ 19,180|
+**R$ 22.311,17**|
 
 ### Recursos Humanos
-Considerando o [relatório gestão da UnB 2014](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2014.pdf), que indica um custo por aluno em aproximadamente R$ 13.123,00 por aluno em um ano.
+Considerando o [relatório gestão da UnB 2014](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2014.pdf), que indica um custo anual por aluno na UnB em aproximadamente R$ 13.123,00.
 
-Aluno em engenharia de Software por hora = Custo anual do aluno/((Créditos na Engenharia de Software ÷ 5 anos) × 15 horas por crédito)
+Custo por hora de um Aluno da UnB = Custo anual do aluno/((Créditos para formação no curso ÷ tempo previsto de curso) × 15 horas estimadas por crédito))
+
 * <strong>Aluno FGA</strong>= `R$ 13.123,00 ÷ ((240 ÷ 5 ) × 15) = R$ 18,22 /h`
 * <strong>Aluno de Artes</strong> = `R$ 13.123,00 ÷ ((212÷ 4 ) × 15) = R$ 16,50 /h`
-* <strong>Aluno de musica</strong> = `R$ 13.123,00 ÷ ((138÷ 3 ) × 15) = R$ 19,01 /h`
+* <strong>Aluno de música</strong> = `R$ 13.123,00 ÷ ((138÷ 3 ) × 15) = R$ 19,01 /h`
 
-* Tempo de desenvolvimento do projeto = 4 (meses) * 30(dias) * 10(horas) = 1.200 hrs.
-* Equipe = 4 desenvolvedores + 2 músicos + 1 artista 
+* Tempo de desenvolvimento do projeto = 4 (meses) * 30(dias) * 2(horas diárias de trabalho) = 240 hrs.
+* Equipe = 4 desenvolvedores + 2 músicos + 2 designer 
 
 Custo em Recursos Humanos
 
-1. Aluno FGA = 4 x 1200hrs x R$ 18,22 /h = <strong>R$ 87.456,00</strong>
-2. Aluno de Artes = 1 x 1200hrs x R$ 16,50 /h = <strong>R$ 19.800,00</strong>
-3. Aluno de musica = 2 x 1200hrs x R$ 19,01 /h = <strong>R$ 45.840,00</strong>
-4. Total =  <strong>R$ 153.096,00</strong>
+1. Aluno FGA = 4 x 240 hrs x R$ 18,22 /h = <strong>R$ 17.491,2</strong>
+2. Aluno de Artes = 2 x 240 hrs x R$ 16,50 /h = <strong>R$ 7.920,00</strong>
+3. Aluno de musica = 2 x 240 hrs x R$ 19,01 /h = <strong>R$ 9.124,8</strong>
+4. Total =  <strong>R$ 34.535,8</strong>
 
 ### Custo total do jogo
 Custo em Recursos Humanos + Recursos Tecnológicos 
