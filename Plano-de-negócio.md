@@ -1,34 +1,38 @@
 # Strife Of MythologyTD (SoMTD)
 ##  Oportunidade de negócio
-O desenvolvimento de jogos independentes (comumente referidos como <em><strong>Indie Games</strong></em>) costuma ser um ambiente bem custoso para a equipe de desenvolvimento, sem o apoio financeiro de estúdios com seus recursos além de inúmeros de artistas e programadores experientes, os jogos <em>Indies</em> buscam mercado apostando na criatividade da equipe e em inovação,e é neste cenário que o <em><strong>SoMTD</strong></em> será desenvolvido, sem grandes perceptivas de lucro, a equipe busca aprimorar seus conhecimentos no desenvolvimento de jogos eletrônicos, sendo o principal objetivo a experiência no ciclo de vida de desenvolvimento de <em>games</em>, podendo trabalhar em uma visão de longo prazo, buscando o reconhecimento e divulgação da marca, podendo captar mais recursos em futuros empreendimentos.       
+Sem o apoio financeiro de grandes estúdios, que contam com inúmeros de artistas e programadores experientes, o desenvolvimento de jogos independentes (comumente referidos como <em><strong>Indie Games</strong></em>) costuma ser um ambiente bem adverso para a equipe de desenvolvimento,  com problemas relacionadas ao tempo e custo do projeto, muitas vezes a equipe investe dinheiro do próprio bolso, mesmo sem uma grande perspectiva de lucro.
+
+Assim neste cenário, para manter algum nível de competitividade, os jogos <em>Indies</em> buscam mercado apostando na criatividade e inovação da equipe, tentando gerar um jogo divertido ao usuário, e é nesta perspectiva que o <em><strong>SoMTD</strong></em> será desenvolvido.
+
+Sem grandes perceptivas de lucro, a equipe busca aprimorar seus conhecimentos no desenvolvimento de jogos eletrônicos, tendo como principal objetivo a experiência no ciclo de vida do projeto e execução de um <em>Game</em>. Trabalhando assim, em uma visão de longo prazo, a qual, busca o reconhecimento e divulgação da marca, podendo em futuros empreendimentos captar mais recursos e seguir desenvolvendo jogos.      
 
 ##  Triângulo de Prioridades
 ### Tempo
-Com a duração do projeto já estabelecida em aproximadamente 4 meses, a qual teve inicio de fato em 15/04 com a definição da proposta de jogo, e cujo termino está estabelecido em 06/07, havendo três marcos neste período: 
+O Projeto tem duração estabelecido em aproximadamente 4 meses, o qual teve início de fato em 15/04/2016 com a definição da proposta do jogo, e cujo término está fixado em 06/07/2016, havendo três marcos neste período: 
 
 1. 25/05 MILESTONE 1 
 2. 17/06 MILESTONE 2
 3. 06/07 MILESTONE 3 
 
-A equipe tem consciência que o tempo é um dos fatores cruciais no sucesso do projeto, sendo um fator de altíssima importância, o qual deve ser seguido de modo a garantir uma boa entrega nos prazos estabelecidos, evitando o acumulo de trabalho ao decorrer do tempo. 
+A equipe tem consciência que o tempo é um dos fatores cruciais no sucesso do projeto, sendo de altíssima importância, o qual deve ser seguido de modo a garantir uma boa entrega nos prazos estabelecidos, evitando o acumulo de trabalho ao decorrer do tempo, além de integras com qualidade inferior ao desejado. 
 
 ### Qualidade
-A qualidade sempre será um fator determinante no sucesso de qualquer projeto, afinal ninguém investirá em um projeto de baixa qualidade, assim mesmo neste curto espaço de tempo o jogo focará em manter uma boa qualidade para que o jogador sinta prazer ao utilizar o game, havendo uma busca pela caracterização de um nível elevado de dificuldade nas fases do jogo, fazendo assim com que o jogador tenha mais interesse ao percorrer pelas fases do <em><strong>SoMTD</strong></em>, deste modo o jogo será projetado de modo a tentar inserir o máximo de prazer os usuário.   
+A qualidade sempre será um fator determinante no sucesso de qualquer projeto, afinal ninguém investirá em um projeto de baixa qualidade, assim mesmo no curto espaço de tempo, o jogo focará em manter uma boa qualidade para que o jogador sinta prazer ao utilizar o _game_, havendo uma busca pela caracterização de um nível elevado de dificuldade nas fases do jogo, fazendo com que o jogador tenha mais interesse ao percorrer pelas fases do <em><strong>SoMTD</strong></em>, deste modo o jogo será projetado com a finalidade de inserir o máximo de prazer ao usuário.   
 
 ### Recursos.
-Com relação aos recursos, não haverá grandes mudanças ao longo do projeto sendo assim este tópico fica em segundo plano.
+Com relação aos recursos, não haverá grandes mudanças ao longo do projeto, sendo assim este tópico fica em segundo plano.
   
 ##  Plataformas
 O ambiente no qual o jogo será inicialmente disponibilizado será nos PC's, os quais podem ser nos Sistemas Operacionais Windows e Linux.
 
 ##  Público-alvo
-O público alvo, são pessoas de qualquer faixa etária que gostem de experimentar jogos novos, mais especificamente no sub-gênero <em><strong>Tower Defense</em></strong>.
+O público alvo, são pessoas de qualquer faixa etária, que gostam de experimentar jogos novos, mais especificamente no sub-gênero <em><strong>Tower Defense</em></strong>.
 
 ##  Estratégia de divulgação
-Uma possível estratégia de divulgação será a publicação do jogo na <em>[Steam](http://steamcommunity.com/greenlight/faq/?l=brazilian)</em>, o qual após o cadastro inicial do desenvolvedor, cobra uma taxa única de $100,00 para a publicação de quantos jogos o desenvolvedor quiser.
+Uma possível estratégia de divulgação será a publicação do jogo na <em>[Steam](http://steamcommunity.com/greenlight/faq/?l=brazilian)</em>, devido ao grande reconhecimento por parte dos fan de jogos, alcançando graças a popularidade da _Steam_ o máximo de jogadores possíveis, com os recursos disponíveis pela equipe. A_Steam_ cobra uma taxa única de $100,00, cobrada no primeiro cadastro na plataforma, feito o cadastro é possível a publicação de quantos jogos o desenvolvedor quiser, associado a esta conta.  
 
 ##  Recursos disponíveis
-Neste calculo tentou-se ao máximo a diminuição de gastos, através da utilização de softwares e demais itens <em>Opem Souce</em>, considerou-se a seguinte tabela:
+Neste calculo tentou-se ao máximo a diminuição de gastos, através da utilização de softwares e demais itens <em>Opem Souce</em>, então considerou-se a seguinte tabela:
 
 ### Recursos Tecnológicos 
 
