@@ -29,10 +29,10 @@ O ambiente no qual o jogo será inicialmente disponibilizado, será nos PC's, os
 O público alvo, são pessoas de qualquer faixa etária, que gostam de experimentar jogos novos, mais especificamente no subgênero <em><strong>Tower Defense</em></strong>.
 
 ## Estratégia de divulgação
-Uma possível estratégia de divulgação será a publicação do jogo na <em>[Steam](http://steamcommunity.com/greenlight/faq/?l=brazilian) </em>, devido ao grande reconhecimento por parte dos fãs de jogos, alcançando graças a popularidade da _Steam_ o máximo de jogadores possíveis, com os recursos disponíveis pela equipe. A_Steam_ cobra uma taxa única de $100,00, cobrada no primeiro cadastro na plataforma, após o cadastro é possível, associado a esta conta, a publicação de quantos jogos o desenvolvedor quiser.  
+Uma possível estratégia de divulgação será a publicação do jogo na <em>[Steam](http://steamcommunity.com/greenlight/faq/?l=brazilian) </em>, devido ao grande reconhecimento por parte dos fãs de jogos, alcançando graças a popularidade da _Steam_ o máximo de jogadores possíveis, com os recursos disponíveis pela equipe. A _Steam_ cobra uma taxa única de $100,00, cobrada no primeiro cadastro na plataforma, após o cadastro é possível, associado a esta conta, a publicação de quantos jogos o desenvolvedor quiser.  
 
 ## Recursos disponíveis
-Neste cálculo tentou-se ao máximo a diminuição de gastos, através da utilização de softwares e demais itens <em>Opem Souce</em>, então considerou-se a seguinte tabela:
+Neste cálculo tentou-se ao máximo a diminuição de gastos, através da utilização de softwares e demais itens <em>Opem Source</em>, então considerou-se a seguinte tabela:
 
 ### Recursos Tecnológicos 
 
