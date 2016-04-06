@@ -9,7 +9,7 @@
 [1. Objetivo do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#1-objetivo-do-jogo)                                   
 [2. História do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#2-hist%C3%B3ria-do-jogo)                                
 [3. Controles do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#3-controles-do-jogo)         
-[4. Requisitos Tecnológicos](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document/_edit#4-requisitos-tecnol%C3%B3gicos)                 
+[4. Requisitos Tecnológicos](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#4-requisitos-tecnol%C3%B3gicos)                 
 
 ## 1. Objetivo do jogo
 
