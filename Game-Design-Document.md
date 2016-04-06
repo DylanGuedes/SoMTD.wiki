@@ -8,7 +8,8 @@
 ## Índice
 [1. Objetivo do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#1-objetivo-do-jogo)                                   
 [2. História do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#2-hist%C3%B3ria-do-jogo)                                
-[3. Controles do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#3-controles-do-jogo)                        
+[3. Controles do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#3-controles-do-jogo)         
+[4. Requisitos Tecnológicos](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document/_edit#4-requisitos-tecnol%C3%B3gicos)                 
 
 ## 1. Objetivo do jogo
 
@@ -40,3 +41,11 @@ O final do jogo pode-se dar de duas formas:
 - As torres que estarão disponíveis dependerá do quanto de ouro que ele terá. 
 - Ele terá a opção de dar upgrades nas torres,que dependerá dos recursos obtidos até aquele momento do jogo.
 - Haverá um menu, onde ele poderá escolher entre retomar o jogo ou ir para o menu inicial.
+
+
+
+## 4. Requisitos Tecnológicos
+
+
+
+O jogo será construído utilizando a linguagem de programação C++, escolhida por possibilitar uso de abstrações (utilizando programação orientada a objetos), ter bibliotecas nativas poderosas (STL) e ser flexível. O compilador que será utilizado, será o G++ devido ser livre e portável. Utilizaremos o GDB como depurador, este escolhido por ser extremamente poderoso. Em relação a editores de texto deixamos aberto para que cada integrante utilize aquele que lhe traga mais conforto durante o desenvolvimento do jogo.
