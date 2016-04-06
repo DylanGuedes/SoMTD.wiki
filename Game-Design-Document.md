@@ -1,21 +1,14 @@
-#  **Strife**
-#  **Of**
-#  **MythologyTD**
-
+#  **Strife of Mythology**
 
 | Versão | Autor | Contato | Data |              
 |--------|--------|--------|----------|
 | 1.0  | Marcelo Martins | martins.oliveira.mo@gmail.com  | 05/04/16 |
 
 
-
-
-
-
-## ìndice
-[1. Objetivo do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document/_edit#1-objetivo-do-jogo)                                   
-[2. História do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document/_edit#2-hist%C3%B3ria-do-jogo)                                
-[3. Controles do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document/_edit#3-controles-do-jogo)                        
+## Índice
+[1. Objetivo do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#1-objetivo-do-jogo)                                   
+[2. História do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#2-hist%C3%B3ria-do-jogo)                                
+[3. Controles do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#3-controles-do-jogo)                        
 
 ## 1. Objetivo do jogo
 
