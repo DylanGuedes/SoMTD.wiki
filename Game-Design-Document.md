@@ -35,9 +35,9 @@ Tower Defense: Um estilo de jogo onde um jogador deve impedir unidades inimigas 
 
 Ao se iniciar o jogo, o jogador terá uma quantidade de ouro suficiente para colocar torres de forma estratégica, tentando evitar a passagem dos inimigos pela trilha. 
 A mudanças de cenários ocorrerá ao decorrer do jogo, a medida em que as torres forem evoluídas, ao chegar em determinado upgrade de uma certa torre, haverá um flash ou uma cortina, indicando a mudança/evolução da era em que se encontrava, mudando a forma de algumas torres e até mesmo do próprio cenário.
-O final do jogo pode-se dar de duas formas:
-	- primeira delas, o jogador posicionou as torres da forma que ele acreditava ser a forma mais estratégica, contudo não era a melhor forma, e ele não conseguiu suportar a *wave*,fazendo com que os inimigos cheguem ao final da trilha, com isso ele irá acumular penalidades, atingindo o máximo de penalidades aparecera a mensagem de “Game Over”;
-	- segunda forma, é o jogador posicionar as torres da forma mais estratégica, conseguindo assim, suportar todas as *waves* impostas, caso isso ocorra, ele irá receber uma mensagem de “You Win”.
+O final do jogo pode-se dar de duas formas:                            
+  * primeira delas, o jogador posicionou as torres da forma que ele acreditava ser a forma mais estratégica, contudo não era a melhor forma, e ele não conseguiu suportar a *wave*,fazendo com que os inimigos cheguem ao final da trilha, com isso ele irá acumular penalidades, atingindo o máximo de penalidades aparecera a mensagem de “Game Over”;                                              
+  * segunda forma, é o jogador posicionar as torres da forma mais estratégica, conseguindo assim, suportar todas as *waves* impostas, caso isso ocorra, ele irá receber uma mensagem de “You Win”.
 
 
 
