@@ -2,7 +2,7 @@
 
 | Versão | Autor | Contato | Data |              
 |--------|--------|--------|----------|
-| 1.0  | Marcelo Martins | martins.oliveira.mo@gmail.com  | 05/04/16 |
+| 1.0  | Marcelo Martins | strifeofmythology@gmail.com  | 05/04/16 |
 
 
 ## Índice
