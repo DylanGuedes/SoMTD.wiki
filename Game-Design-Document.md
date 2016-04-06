@@ -2,14 +2,24 @@
 
 | Versão | Autor | Contato | Data |              
 |--------|--------|--------|----------|
-| 1.0  | Marcelo Martins | strifeofmythology@gmail.com  | 05/04/16 |
+| 0.1.0  | Marcelo Martins | strifeofmythology@gmail.com  | 05/04/16 |
+| 0.1.1  | Marcelo Martins | strifeofmythology@gmail.com  | 06/04/16 |
 
 
 ## Índice
 [1. Objetivo do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#1-objetivo-do-jogo)                                   
 [2. História do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#2-hist%C3%B3ria-do-jogo)                                
 [3. Controles do jogo](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#3-controles-do-jogo)         
-[4. Requisitos Tecnológicos](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#4-requisitos-tecnol%C3%B3gicos)                 
+[4. Requisitos Tecnológicos](https://github.com/StrifeOfMythologyTD/SoMTD/wiki/Game-Design-Document#4-requisitos-tecnol%C3%B3gicos)    
+
+
+           
+######  Histórico de Revisão                                                    
+| Autor | Alterações | Data |
+|--------|--------|--------|
+ Marcelo Martins | Adição das sessões 1. ,2. ,3.  | 05/04/16 |
+ Marcelo Martins | Adição da sessão 4.  | 06/04/16 |
+             
 
 ## 1. Objetivo do jogo
 
