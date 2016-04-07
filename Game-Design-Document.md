@@ -17,8 +17,8 @@
 ######  Histórico de Revisão                                                    
 | Autor | Alterações | Data |
 |--------|--------|--------|
- Marcelo Martins | Adição das sessões 1. ,2. ,3.  | 05/04/16 |
- Marcelo Martins | Adição da sessão 4.  | 06/04/16 |
+ Marcelo Martins | Adição das seções 1. ,2. ,3.  | 05/04/16 |
+ Marcelo Martins | Adição da seção 4.  | 06/04/16 |
              
 
 ## 1. Objetivo do jogo
