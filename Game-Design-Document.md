@@ -64,6 +64,7 @@ Os Requisitos que serão utilizados no jogo serão:
 * O jogo será construído utilizando a linguagem de programação C++ 11;         
 * Utilizaremos a SDL2 para a parte gráfica e áudio;
 * O compilador que será utilizado, será o G++;           
-* Utilizaremos um Sistema Operacional Linux, podendo ser utilizada a distribuição de sua preferência.     
+* Utilizaremos um Sistema Operacional Linux, podendo ser utilizada a distribuição de sua preferência.
+* Será utilizado a ferramenta [Aseprite](http://www.aseprite.org/) para o desenho.           
 
-O jogo não possuirá nenhum sistema de _cheats_, uma vez que o jogo terá um alto nível dificuldade no começo do jogo, podendo assim, exibir o jogo para todos aqueles que se interessarem.
+A princípio o jogo permitirá a utilização de um _cheat_ para a adição de gold para a exibição de torres e upgrades dessas, e outro que permitirá o desbloqueio de torres mais fortes, para uma exibição mais rápida, caso seja necessário.
