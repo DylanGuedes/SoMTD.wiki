@@ -57,5 +57,11 @@ O final do jogo pode-se dar de duas formas:
 ## 4. Requisitos Tecnológicos
 
 
+Os Requisitos que serão utilizados no jogo serão:    
 
-O jogo será construído utilizando a linguagem de programação C++, escolhida por possibilitar uso de abstrações (utilizando programação orientada a objetos), ter bibliotecas nativas poderosas (STL) e ser flexível. O compilador que será utilizado, será o G++ devido ser livre e portável. Utilizaremos o GDB como depurador, este escolhido por ser extremamente poderoso. Em relação a editores de texto deixamos aberto para que cada integrante utilize aquele que lhe traga mais conforto durante o desenvolvimento do jogo.
+* O jogo será construído utilizando a linguagem de programação C++ 11;         
+* Utilizaremos a SDL2 para a parte gráfica e áudio;
+* O compilador que será utilizado, será o G++;           
+* Utilizaremos um Sistema Operacional Linux, podendo ser utilizada a distribuição de sua preferência.     
+
+O jogo não possuirá nenhum sistema de _cheats_, uma vez que o jogo terá um alto nível dificuldade no começo do jogo, podendo assim, exibir o jogo para todos aqueles que se interessarem.
