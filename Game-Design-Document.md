@@ -83,9 +83,11 @@ O final do jogo pode-se dar de duas formas:
  * - Escolha de Deuses;    
  * - Seleção de torres;    
 
+## 4. Telas
 
 
-## 4. Requisitos Tecnológicos
+
+## 5. Requisitos Tecnológicos
 
 
 - Os Requisitos que serão utilizados no jogo serão:    
